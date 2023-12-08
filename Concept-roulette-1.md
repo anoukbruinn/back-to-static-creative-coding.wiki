@@ -64,4 +64,6 @@ Mijn belangrijkste code dat ik hiervoor heb gebruikt heb ik hieronder weergeven.
 
 Uiteindelijk heb ik dit laten zien aan klasgenoten en deze hebben mij tips gegeven. Deze heb ik in mijn issues gezet. 
 
+<img width="1671" alt="Scherm­afbeelding 2023-12-08 om 12 13 09" src="https://github.com/anoukbruinn/back-to-static-creative-coding/assets/112856687/e765dc00-0d0f-4876-a8e2-03d06ef7668d">
+<img width="1671" alt="Scherm­afbeelding 2023-12-08 om 12 13 03" src="https://github.com/anoukbruinn/back-to-static-creative-coding/assets/112856687/7cbeca14-31ea-4f9d-844b-696fbd643402">
 
