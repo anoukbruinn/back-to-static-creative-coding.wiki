@@ -14,7 +14,10 @@ Het thema dat ik had was Angry complex composition page-transition. Dit is uitei
 
 Voor dit thema wist ik eigenlijk gelijk al wat ik wilde doen. Ik wilde dat als je over een button hovert dat de gradient veranderd van kant. Ik heb hiervoor onderzoek gedaan, er waren hier ook veel video's over te vinden hoe je dit het beste kon maken. Aangezien wij best weinig kleuren hebben in onze website had ik niet veel keuze voor de gradient kleuren. Ik heb 4 verschillende soorten buttons gemaakt waar je uit kon kiezen. 
 
-Voordat ik hieraan begon heb ik ook nog een moodboard gemaakt zodat het ook nog duidelijker was voor andere als ik het aan hun uitlegde. 
+Voordat ik hieraan begon heb ik ook nog een moodboard en een breakdown schets gemaakt zodat het ook nog duidelijker was voor andere als ik het aan hun uitlegde. 
+
+<img width="567" alt="Scherm­afbeelding 2023-12-08 om 12 31 06" src="https://github.com/anoukbruinn/back-to-static-creative-coding/assets/112856687/a4228df1-ed2b-4a05-8065-b0f7448dcf29">
+
 
 <img width="642" alt="Scherm­afbeelding 2023-12-08 om 11 48 41" src="https://github.com/anoukbruinn/back-to-static-creative-coding/assets/112856687/c70ba1ea-e681-4085-acf7-565293d978b1">
 
