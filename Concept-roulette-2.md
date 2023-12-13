@@ -16,3 +16,18 @@ Zie hieronder wat voorbeelden van Glitzy 90s space psychedelia text
 <img width="500" alt="Scherm­afbeelding 2023-12-12 om 11 59 53" src="https://github.com/anoukbruinn/back-to-static-creative-coding/assets/112856687/291646b8-5fa4-4818-84e6-daad29c7e7e0">
 
 
+***
+
+Ik heb een nieuwe kaart gemaakt voor deze creative coding, een wat recentere style. 
+<img width="800" alt="Scherm­afbeelding 2023-12-13 om 13 46 31" src="https://github.com/anoukbruinn/back-to-static-creative-coding/assets/112856687/cae4860f-b18f-4d89-9e60-816942364112">
+
+Deze komen dan meerdere keren op een rijtje naast elkaar te staan. Zoals hieronder ook op het oude design is weergeven.
+
+
+
+
+<img width="800" alt="Scherm­afbeelding 2023-12-13 om 13 47 18" src="https://github.com/anoukbruinn/back-to-static-creative-coding/assets/112856687/dba5819b-2b7c-4236-bc88-fc9cb775e303">
+
+Door op een kaartje te klikken ga je naar een andere pagina en krijg je de naam met het hoofd te zien. Met de naam als animation zoals de voorbeelden hierboven.
+
+<img width="650" alt="Scherm­afbeelding 2023-12-13 om 13 55 44" src="https://github.com/anoukbruinn/back-to-static-creative-coding/assets/112856687/6618cc3d-07bb-44d4-939e-f9e8a439868b">
