@@ -1,7 +1,19 @@
 ## Glitzy 90s space psychedelia text animation
 
 Voor mijn 2e concept roulette heb ik het thema Glitzy 90s space psychedelia text animation.
-Ik wil dit toevoegen aan de spelerskaarten. Wanneer je op een spelerskaart klikt dat je een Glitzy 90s space psychedelia text animation krijgt van de naam van de speler. Een spelerskaart ziet er zo uit 
+Ik wil dit toevoegen aan de spelerskaarten. Wanneer je op een spelerskaart klikt dat je een Glitzy 90s space psychedelia text animation krijgt van de naam van de speler. 
+
+## design 
+
+<img width="650" alt="Scherm­afbeelding 2023-12-13 om 13 58 48" src="https://github.com/anoukbruinn/back-to-static-creative-coding/assets/112856687/8f5022ed-79e3-40c2-95dd-32b68599117e">
+
+
+
+***
+
+
+
+Een spelerskaart ziet er zo uit 
 
 <img width="324" alt="Scherm­afbeelding 2023-12-12 om 12 27 02" src="https://github.com/anoukbruinn/back-to-static-creative-coding/assets/112856687/2bb2149d-b195-4690-a976-feea463a38d9">
 
